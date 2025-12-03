@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8511252e-dfa6-44b7-908f-28de877d491b" name="Changes" comment="Update: gabor filter example showing file, give 4 different angle images for helping presentation">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CNN_Testing/CNN_Testing_One.py" beforeDir="false" afterPath="$PROJECT_DIR$/CNN_Testing/CNN_Testing_One.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform)); sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo, NoAppException&#10;for module in [&quot;main.py&quot;, &quot;wsgi.py&quot;, &quot;app.py&quot;]:&#10;    try: locals().update(ScriptInfo(app_import_path=module, create_app=None).load_app().make_shell_context()); print(&quot;\nFlask App: %s&quot; % app.import_name); break&#10;    except NoAppException: pass" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="wang5242 &lt;wang5242@purdue.edu&gt;" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="2ugtgG9IeNFXGtFxArSAhb9WTul" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.CNN_Testing_One.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "Wang5242",
+    "last_opened_file_path": "D:/Generative Visual Model - CMMD",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-PY-243.22562.220" />
+        <option value="bundled-python-sdk-0fc6c617c4bd-9a18a617cbe4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8511252e-dfa6-44b7-908f-28de877d491b" name="Changes" comment="" />
+      <created>1742682154549</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1742682154549</updated>
+      <workItem from="1742682155622" duration="984000" />
+      <workItem from="1742683226282" duration="1666000" />
+      <workItem from="1742684904859" duration="7138000" />
+      <workItem from="1742862191068" duration="98000" />
+      <workItem from="1742871074602" duration="42000" />
+      <workItem from="1742871845139" duration="2075000" />
+      <workItem from="1742874885346" duration="5906000" />
+      <workItem from="1742888274137" duration="375000" />
+      <workItem from="1742922707094" duration="463000" />
+      <workItem from="1742923253509" duration="741000" />
+      <workItem from="1742924458930" duration="3135000" />
+      <workItem from="1742967371212" duration="47000" />
+      <workItem from="1743394806446" duration="667000" />
+      <workItem from="1743395800076" duration="1394000" />
+      <workItem from="1743397296457" duration="2674000" />
+      <workItem from="1743472670359" duration="743000" />
+      <workItem from="1743551804862" duration="1448000" />
+      <workItem from="1743896571901" duration="10658000" />
+      <workItem from="1743984382802" duration="1892000" />
+      <workItem from="1744002033252" duration="2395000" />
+      <workItem from="1744145622523" duration="627000" />
+      <workItem from="1744407089881" duration="4000" />
+      <workItem from="1744682302417" duration="3445000" />
+      <workItem from="1744732325897" duration="7612000" />
+      <workItem from="1744750288683" duration="611000" />
+      <workItem from="1745348269773" duration="642000" />
+      <workItem from="1745349279689" duration="1512000" />
+      <workItem from="1745352927247" duration="839000" />
+      <workItem from="1745354082885" duration="3274000" />
+      <workItem from="1745900938609" duration="4000" />
+      <workItem from="1745950489551" duration="753000" />
+      <workItem from="1746224139877" duration="709000" />
+      <workItem from="1750122296890" duration="381000" />
+    </task>
+    <task id="LOCAL-00001" summary="Create CNN Testing File">
+      <option name="closed" value="true" />
+      <created>1742684217187</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1742684217187</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Update VGG16 model:&#10;This update changes some parameters and keeps the same data sources/test cases as other models">
+      <option name="closed" value="true" />
+      <created>1744732599917</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1744732599917</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Update VGG16 model:&#10;This update changes some parameters and keeps the same data sources/test cases as other models">
+      <option name="closed" value="true" />
+      <created>1744732769795</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1744732769795</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Update: using rgb 3 channels for input, add image net on it">
+      <option name="closed" value="true" />
+      <created>1744742387992</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1744742387992</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Update: last improve final version, give 2 phases training strategy with changing learning rate; stronger random Augmentations">
+      <option name="closed" value="true" />
+      <created>1745950577978</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1745950577978</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Update: gabor filter example showing file, give 4 different angle images for helping presentation">
+      <option name="closed" value="true" />
+      <created>1745950661305</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1745950661305</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="Wang5242" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="remove image data from branch" />
+    <MESSAGE value="Create CNN Testing File" />
+    <MESSAGE value="Update VGG16 model:&#10;This update changes some parameters and keeps the same data sources/test cases as other models" />
+    <MESSAGE value="Update: using rgb 3 channels for input, add image net on it" />
+    <MESSAGE value="Update: last improve final version, give 2 phases training strategy with changing learning rate; stronger random Augmentations" />
+    <MESSAGE value="Update: gabor filter example showing file, give 4 different angle images for helping presentation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update: gabor filter example showing file, give 4 different angle images for helping presentation" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BoneClassification_S25$CNN_Testing_One.coverage" NAME="CNN_Testing_One Coverage Results" MODIFIED="1746224176361" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/CNN_Testing" />
+  </component>
+</project>

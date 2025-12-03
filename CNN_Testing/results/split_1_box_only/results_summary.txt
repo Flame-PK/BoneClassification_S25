@@ -1,0 +1,11 @@
+Split 1 (box_only) Results
+========================================
+
+Dataset Statistics:
+Training images: 640 - Tibia: 326, Radius: 314
+Validation images: 160 - Tibia: 74, Radius: 86
+Testing images: 200 - Tibia: 100, Radius: 100
+
+Final Performance:
+Test Loss: 77.9458
+Test Accuracy: 0.5050
